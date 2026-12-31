@@ -99,7 +99,7 @@
   "how-to-connect-to-8021x-enterprise-wifi-on-raspberry-pi.md": "files/aj01hfxi2fl3",
   "how-to-connect-to-wifi-for-raspberry-pi.md": "files/y3xmqk2jrlnh",
   "how-to-contact-optisigns-support.md": "files/n54awrbck3cf",
-  "how-to-control-and-schedule-playlist-items.md": "files/drf6vmqokf7v",
+  "how-to-control-and-schedule-playlist-items.md": "files/tfolbptup13u",
   "how-to-create-a-content-library-kiosk.md": "files/0ugizyr9w9oj",
   "how-to-create-a-scrolling-strip-bars.md": "files/eafgq0d3akwt",
   "how-to-create-an-attract-screen-for-your-kiosk.md": "files/g9qtcsrgprg8",
@@ -186,7 +186,7 @@
   "how-to-unpair-a-device-screen.md": "files/pycdwd7hkpsz",
   "how-to-unpin-optisigns-app-on-your-managed-android-stick-player.md": "files/jl022wt9vsqu",
   "how-to-update-fire-tv-os-to-latest-version.md": "files/s0rlyh004c30",
-  "how-to-upload-manage-your-files-assets.md": "files/d9n063szcz5o",
+  "how-to-upload-manage-your-files-assets.md": "files/bqoincyew6us",
   "how-to-use-a-pdf-with-optisigns.md": "files/rd7c0calq92m",
   "how-to-use-advanced-website-app.md": "files/h4a6u1rz0tz0",
   "how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing.md": "files/w8oia0zd0c1b",
@@ -349,7 +349,7 @@
   "present-share-your-screen-with-optisigns-aericast-add-on.md": "files/agrp4bspehzg",
   "promax.md": "files/71zswrn4i0ap",
   "proplayer.md": "files/kvn732vbmw1h",
-  "push-contents-to-your-screens.md": "files/4g8urwj5qf86",
+  "push-contents-to-your-screens.md": "files/0d2hl1da88h3",
   "raspberry-pi.md": "files/zaxnbi2ko53b",
   "remotely-control-and-command-optisigns-devices.md": "files/ep1vs3bt97jl",
   "resolve-autostart-issues-on-your-android-tv-devices.md": "files/o6x6zv0w8grf",
@@ -500,5 +500,6 @@
   "mute-a-screen-or-change-its-volume.md": "files/hdrv25s95aog",
   "get-a-new-pairing-code-for-your-screen.md": "files/oqk93b2j9ewb",
   "optisigns-plans-and-pricing.md": "files/g8slnpsvuk0z",
-  "forgot-your-password-or-didnt-get-the-reset-email.md": "files/wwmjsbue3luk"
+  "forgot-your-password-or-didnt-get-the-reset-email.md": "files/wwmjsbue3luk",
+  "content-approval-with-revue.md": "files/0698w9ehimig"
 }
